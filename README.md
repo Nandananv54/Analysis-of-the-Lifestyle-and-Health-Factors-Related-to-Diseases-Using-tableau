@@ -1,0 +1,2 @@
+# Analysis-of-the-Lifestyle-and-Health-Factors-Related-to-Diseases-Using-tableau
+A Tableau data visualization project that analyzes lifestyle and health factors influencing diseases such as heart disease, diabetes, and high blood pressure. The project includes data cleaning, visualizations, and an interactive dashboard to identify patterns and relationships between lifestyle habits and health outcomes.
